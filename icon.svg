@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#e8557a"/>
+  <circle cx="256" cy="270" r="232" fill="#f7a8bd"/>
+  <!-- capucha azul -->
+  <path d="M70 330 C52 190 120 70 256 62 C392 70 462 180 440 330 C432 400 420 450 400 512 L112 512 C92 450 78 400 70 330 Z" fill="#2747c9"/>
+  <path d="M96 300 C90 180 160 98 256 94 C352 98 420 178 414 300" fill="none" stroke="#1d36a3" stroke-width="10" stroke-linecap="round"/>
+  <!-- cuello y hombros -->
+  <path d="M150 512 C170 440 342 440 362 512 Z" fill="#1d36a3"/>
+  <!-- cara -->
+  <ellipse cx="256" cy="292" rx="142" ry="152" fill="#f4c7a8"/>
+  <!-- borde de capucha encima de la frente -->
+  <path d="M118 250 C120 160 186 118 256 116 C326 118 392 160 394 250 C380 190 330 150 256 148 C182 150 132 190 118 250 Z" fill="#2747c9"/>
+  <!-- mejillas -->
+  <ellipse cx="172" cy="330" rx="32" ry="20" fill="#f29a94" opacity=".7"/>
+  <ellipse cx="340" cy="330" rx="32" ry="20" fill="#f29a94" opacity=".7"/>
+  <!-- cejas -->
+  <path d="M160 236 C182 222 210 222 230 232" fill="none" stroke="#5a3a2a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M282 232 C302 222 330 222 352 236" fill="none" stroke="#5a3a2a" stroke-width="9" stroke-linecap="round"/>
+  <!-- ojos cerrados sonriendo -->
+  <path d="M166 280 C182 262 214 262 230 278" fill="none" stroke="#2d2228" stroke-width="10" stroke-linecap="round"/>
+  <path d="M282 278 C298 262 330 262 346 280" fill="none" stroke="#2d2228" stroke-width="10" stroke-linecap="round"/>
+  <!-- nariz -->
+  <path d="M240 318 C248 330 264 330 272 318" fill="none" stroke="#c98b6c" stroke-width="8" stroke-linecap="round"/>
+  <!-- boca -->
+  <path d="M190 356 C220 362 292 362 322 356 C318 402 288 422 256 422 C224 422 194 402 190 356 Z" fill="#9b2c3c"/>
+  <path d="M198 360 C228 366 284 366 314 360 C312 374 304 382 296 384 C270 388 242 388 216 384 C208 382 200 374 198 360 Z" fill="#fff"/>
+  <ellipse cx="256" cy="408" rx="30" ry="10" fill="#e86a7a"/>
+</svg>
